@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Plan You'll Actually Stick To | BRAND_NAME — Online Coaching, Perth, WA</title>
+  <meta name="description" content="Evidence-based online training and nutrition coaching built around how you already eat, train, and live. Coached by an ex-pro bodybuilder in Perth, WA." />
+  <style>
+    :root {
+      --bg-page: #F6F5F0;
+      --bg-surface: #FFFFFF;
+      --bg-dark: #121417;
+      --bg-dark-elevated: #1B1F24;
+      --text-primary: #14171A;
+      --text-secondary: #4B525A;
+      --text-on-dark: #F4F5F6;
+      --text-muted-on-dark: #A6B0BA;
+      --accent: #C84B1C;
+      --accent-hover: #A93D15;
+      --accent-soft: #FDF0EB;
+      --border-subtle: #E2E0D8;
+      --border-dark: #2A3038;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --max-w: 1080px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-bottom: 1px solid var(--border-dark);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+      color: var(--text-on-dark);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-muted-on-dark);
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-on-dark);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.4rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-on-dark);
+      border-color: #49525E;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-on-dark);
+    }
+
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--text-primary);
+      border-color: #B9B6AC;
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--text-primary);
+    }
+
+    .btn-sm {
+      padding: 0.55rem 1rem;
+      font-size: 0.875rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 4rem 0 4.5rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #F08A63;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      max-width: 18ch;
+    }
+
+    .hero-sub {
+      margin: 0 0 2rem;
+      font-size: 1.125rem;
+      color: var(--text-muted-on-dark);
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .proof-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text-on-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .proof-item span {
+      font-size: 0.875rem;
+      color: var(--text-muted-on-dark);
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-surface {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-head {
+      max-width: 62ch;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-head h2 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 1.025rem;
+    }
+
+    /* 3-Step Grid */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 1rem;
+    }
+
+    .step-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+
+    .step-card p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Comparison Table */
+    .comparison-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      min-width: 560px;
+    }
+
+    th, td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+      font-size: 0.95rem;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    thead th {
+      background: var(--bg-page);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+
+    thead th.col-ours {
+      color: var(--accent);
+    }
+
+    td:first-child {
+      font-weight: 600;
+      width: 24%;
+    }
+
+    td.col-typical {
+      color: var(--text-secondary);
+      width: 38%;
+    }
+
+    td.col-ours {
+      background: #FCF9F7;
+      width: 38%;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-card.featured {
+      border: 2px solid var(--accent);
+      background: #FFFFFF;
+    }
+
+    .badge {
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #FFFFFF;
+      margin-bottom: 0.75rem;
+    }
+
+    .price-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.35rem;
+    }
+
+    .price-desc {
+      margin: 0 0 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .price-amount {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .price-amount span {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      flex-grow: 1;
+    }
+
+    .feature-list li {
+      position: relative;
+      padding-left: 1.4rem;
+      font-size: 0.95rem;
+    }
+
+    .feature-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Pricing pay-note + intake links */
+    .pay-note {
+      max-width: 78ch;
+      margin: 1.75rem 0 0;
+      padding: 1rem 1.25rem;
+      background: var(--accent-soft);
+      border: 1px solid #F3D5C7;
+      border-radius: var(--radius-md);
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+    .price-intake-link {
+      display: block;
+      text-align: center;
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+    }
+    /* Pre-launch coach ops checklist note */
+    .ops-note {
+      max-width: 78ch;
+      margin: 1.25rem 0 1rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      max-width: 780px;
+    }
+
+    details {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.25rem;
+    }
+
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      line-height: 1;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin: 0.85rem 0 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Final CTA */
+    .cta-band {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 4rem 0;
+      text-align: left;
+    }
+
+    .cta-band h2 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+      letter-spacing: -0.02em;
+    }
+
+    .cta-band p {
+      margin: 0 0 1.75rem;
+      color: var(--text-muted-on-dark);
+      max-width: 56ch;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-page);
+      border-top: 1px solid var(--border-subtle);
+      padding: 2.5rem 0;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .disclaimer {
+      max-width: 78ch;
+      margin: 0 0 1rem;
+    }
+
+    .sources-note {
+      margin: 0;
+      font-size: 0.8rem;
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+      .hero {
+        padding: 5.5rem 0 5rem;
+      }
+      .hero-proof {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!--
+    SETUP NOTE BEFORE PUBLISHING (all edits happen in ONE place — the BRAND & PAYMENT CONFIG <script> near the bottom of this file):
+    1. Brand: set BRAND_NAME and BRAND_MARK. Until then the visible fallback is the literal placeholder text, never a locked brand.
+    2. #STRIPE-ONE-OFF-LINK / #STRIPE-MONTHLY-LINK stay as clearly marked placeholders until Stripe is approved and live.
+       Once live: point the buttons at the real payment links AND set each Stripe link's post-payment redirect to /intake.html
+       so every client still completes the intake.
+    3. Bank transfer fallback: BANK_NAME / BSB / ACCOUNT_NAME / ACCOUNT_NUMBER / PAYMENT_REFERENCE are placeholders only.
+       This page never displays them — it says bank details are emailed privately after booking.
+    4. The intake form is deployed at /intake.html and is already linked from the hero, both pricing cards and the final CTA.
+  -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span data-brand-mark>BRAND_MARK</span> <span data-brand-name>BRAND_NAME</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="#why-different">Why it's different</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="intake.html">Intake form</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#pricing">Start your plan</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Online Coaching · Perth, Western Australia</span>
+        <h1>A plan you'll actually stick to.</h1>
+        <p class="hero-sub">
+          Built around how you already eat, train, and live. Every calorie, protein, and training target is backed by sports-science research — and rewritten after Week 1 to cut the exercises you hate.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="intake.html">Start the 4-minute intake</a>
+          <a class="btn btn-secondary" href="#pricing">See coaching options</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item">
+            <strong>Ex-Pro Bodybuilder Programming</strong>
+            <span>Original training splits built from the ground up — never copy-pasted templates.</span>
+          </div>
+          <div class="proof-item">
+            <strong>Zero Forced Meal Prep</strong>
+            <span>Keep your family dinners and use Australian ready meals when life gets busy.</span>
+          </div>
+          <div class="proof-item">
+            <strong>Live, Editable Plans</strong>
+            <span>Week 1 runs the ideal baseline. Week 2 onwards is reshaped around what you enjoy.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works in 3 steps</h2>
+          <p>Most online programs hand you a rigid PDF and hope for the best. By week three, you're bored or burnt out. Here's how we do it properly.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">STEP 01</span>
+            <h3>Tell me how you actually live</h3>
+            <p>Fill out a 4-minute intake form covering your goals, weight, height, gym setup, schedule, and real eating habits — including whether you hate cooking or eat big family dinners.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">STEP 02</span>
+            <h3>Run your Week 1 ideal baseline</h3>
+            <p>Within 48 hours you get an editable plan with research-backed calorie (kJ/kcal) and protein targets, practical Australian food options, and a tailored training split.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">STEP 03</span>
+            <h3>Cut what you hate, keep what works</h3>
+            <p>After Week 1, tell me every exercise that felt awkward, wrecked your joints, or made you dread the gym. I swap them out and compress the plan until it fits like a glove.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-different" class="section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why this works when typical PT plans don't</h2>
+          <p>The best program on paper is useless if you quit in fortnight two. Adherence beats perfection every single time.</p>
+        </div>
+        <div class="comparison-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Area</th>
+                <th scope="col">Typical Online PT</th>
+                <th scope="col" class="col-ours">A Plan You'll Actually Stick To</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Training Program</td>
+                <td class="col-typical">Fixed PDF copy-pasted from a template. If you hate half the lifts, bad luck.</td>
+                <td class="col-ours">Original programming tested in Week 1, then rebuilt to remove exercises you hate and keep progress moving.</td>
+              </tr>
+              <tr>
+                <td>Nutrition Structure</td>
+                <td class="col-typical">Six Tupperware meals of dry chicken, rice, and broccoli that ignore your household.</td>
+                <td class="col-ours">Built around your real routine — light breakfast/lunch, Australian ready meals (like <a href="https://www.mymusclechef.com/menu/meals" target="_blank" rel="noopener">My Muscle Chef</a> or <a href="https://www.youfoodz.com/" target="_blank" rel="noopener">Youfoodz</a>), and room for family dinners.</td>
+              </tr>
+              <tr>
+                <td>Targets &amp; Science</td>
+                <td class="col-typical">Arbitrary crash-diet calories with US labels and zero explanation.</td>
+                <td class="col-ours">Clear Australian kJ/calorie targets and evidence-based protein ranges (1.6–2.2 g/kg per <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton et al.</a> &amp; <a href="https://pubmed.ncbi.nlm.nih.gov/24864135/" target="_blank" rel="noopener">Helms et al.</a>).</td>
+              </tr>
+              <tr>
+                <td>Ongoing Support</td>
+                <td class="col-typical">One-and-done handover with no feedback loop when work or life shifts.</td>
+                <td class="col-ours">Editable live document that adapts with your schedule, recovery, and preferences every week.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple, transparent pricing (AUD)</h2>
+          <p>Start with a one-off custom plan if you want a solid roadmap, or jump on monthly coaching if you want weekly tweaks and accountability.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>One-Off Custom Plan</h3>
+            <p class="price-desc">Best if you're self-motivated and want a custom, evidence-based training and nutrition blueprint.</p>
+            <div class="price-amount">A$119 <span>one-time</span></div>
+            <ul class="feature-list">
+              <li>Custom calorie (kJ/kcal) &amp; protein targets for your goal</li>
+              <li>Habit-built nutrition structure (no forced meal prep)</li>
+              <li>Original training split matched to your gym &amp; schedule</li>
+              <li><strong>Includes 1× Week-1 Rebuild:</strong> tell me which exercises you hate and I'll optimise and compress the plan</li>
+              <li>Delivered as an editable Google Doc + PDF within 48 hours</li>
+            </ul>
+            <a class="btn btn-outline-dark btn-block" href="#STRIPE-ONE-OFF-LINK">Get your custom plan — A$119</a>
+            <a class="price-intake-link" href="intake.html">Card checkout coming — start with the intake form</a>
+          </article>
+
+          <article class="price-card featured">
+            <span class="badge">Most Popular</span>
+            <h3>Monthly Adaptive Coaching</h3>
+            <p class="price-desc">Best if you want your plan evolving with you every week until results become automatic.</p>
+            <div class="price-amount">A$199 <span>/ month · cancel anytime</span></div>
+            <ul class="feature-list">
+              <li>Everything in the One-Off Custom Plan</li>
+              <li><strong>Weekly check-ins &amp; live plan tweaks</strong> (exercises, volume, and nutrition adjustments)</li>
+              <li>Progress tracking across weight, measurements, and key lifts</li>
+              <li>Direct messaging support for form questions &amp; meal swaps</li>
+              <li>Flexible adjustments for travel, FIFO swings, or busy weeks</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#STRIPE-MONTHLY-LINK">Start monthly coaching — A$199/mo</a>
+            <a class="price-intake-link" href="intake.html">Card checkout coming — start with the intake form</a>
+          </article>
+        </div>
+        <p class="pay-note">
+          <strong>Bank transfer available while card payments are being set up:</strong> complete the
+          <a href="intake.html">intake form</a> and the payment details — BSB, account name, account number and your
+          personal payment reference — are emailed to you privately after booking. Bank details are never published on
+          this page. Questions first? <a id="pay-mailto" href="mailto:newmy@mail.grokbot.com">Email the coach</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do I need to do hours of Sunday meal prep?</summary>
+            <p>No. If you like cooking, great — we'll build around it. If you're time-poor, we'll use high-protein supermarket staples, shakes, or Australian ready meals like My Muscle Chef or Youfoodz for breakfast and lunch so you can still sit down to a normal dinner with your partner or family.</p>
+          </details>
+          <details>
+            <summary>What if I hate half the exercises in Week 1?</summary>
+            <p>That's the whole point of Week 1. I start you on the strongest evidence-based baseline for your goals, then you flag every movement you hate or that irritates a joint. I swap them for equally effective alternatives you actually enjoy so you keep turning up.</p>
+          </details>
+          <details>
+            <summary>How do I track Australian kilojoules without a headache?</summary>
+            <p>Every plan includes both calories and Australian kilojoules, plus the simple rule of thumb: divide kJ on any Aussie nutrition label by 4 to get approximate calories (exact conversion is 4.184 kJ per calorie per the <a href="https://www.betterhealth.vic.gov.au/health/healthyliving/kilojoules-and-calories" target="_blank" rel="noopener">Better Health Channel</a>).</p>
+          </details>
+          <details>
+            <summary>What happens right after I pay?</summary>
+            <p>Card checkout will run securely via <a href="https://stripe.com/au/checkout/payment-links" target="_blank" rel="noopener">Stripe</a> (cards, Apple Pay, Google Pay), and you'll be redirected straight to the 4-minute intake form. While card payments are being set up, bank transfer is available: complete the intake form and the bank details plus your payment reference are emailed to you privately. Either way, once your intake is in, your custom plan link lands in your inbox within 48 hours.</p>
+          </details>
+          <details>
+            <summary>Is there a lock-in contract on monthly coaching?</summary>
+            <p>No lock-in contracts. Stay as long as you're getting value, and cancel anytime before your next billing date.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <h2>Ready for a plan built around your actual life?</h2>
+        <p>Pick your option, spend 4 minutes on the intake form, and get your Week 1 plan in your inbox within 48 hours.</p>
+        <div class="hero-actions" style="margin-bottom: 0;">
+          <a class="btn btn-primary" href="intake.html">Start the intake now — pay after</a>
+          <a class="btn btn-secondary" href="#STRIPE-MONTHLY-LINK">Monthly Coaching (A$199/mo)</a>
+          <a class="btn btn-secondary" href="#STRIPE-ONE-OFF-LINK">One-Off Plan (A$119)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclaimer">
+        <strong>General Health &amp; Fitness Disclaimer:</strong> All training programs, nutrition targets, and coaching guidance provided are for general fitness and educational purposes only. I am a fitness coach, not a doctor, physiotherapist, or Accredited Practising Dietitian. Nothing provided constitutes medical advice, diagnosis, or treatment, and individual results vary based on adherence and personal factors. Please consult a qualified GP or healthcare professional before starting any new exercise or nutrition program, particularly if you have pre-existing injuries, medical conditions, or dietary restrictions.
+      </p>
+      <p class="sources-note">
+        Research references: <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton et al. (2018), BJSM</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24864135/" target="_blank" rel="noopener">Helms et al. (2014), JISSN</a> · <a href="https://www.betterhealth.vic.gov.au/health/healthyliving/kilojoules-and-calories" target="_blank" rel="noopener">Better Health Channel (VIC)</a>.
+      </p>
+      <p class="ops-note">
+        <strong>Coach ops checklist:</strong> a current Australian fitness-industry public liability and professional
+        indemnity insurance policy is required before taking on paying clients. This site does not represent that a
+        policy is already held — insurance status is confirmed privately during onboarding.
+      </p>
+    </div>
+  </footer>
+  <script>
+    // ============================================================
+    // BRAND & PAYMENT CONFIG — the single place to edit.
+    // BRAND_NAME / BRAND_MARK: replace once the final brand is chosen.
+    // Everything below stays a clearly marked placeholder until it is
+    // explicitly approved. There are NO live payment links in this file.
+    // ============================================================
+    const BRAND_NAME = "BRAND_NAME";
+    const BRAND_MARK = "BRAND_MARK";
+
+    // Bank-transfer fallback (placeholders ONLY — never publish real
+    // account numbers publicly; details are emailed privately after booking).
+    const BANK_DETAILS = {
+      bankName: "BANK_NAME",
+      bsb: "BSB",
+      accountName: "ACCOUNT_NAME",
+      accountNumber: "ACCOUNT_NUMBER",
+      paymentReference: "PAYMENT_REFERENCE"
+    };
+
+    // Coach inbox used on the public "Email the coach" link.
+    const COACH_EMAIL = "newmy@mail.grokbot.com";
+    document.querySelectorAll("[data-brand-name]").forEach((el) => { el.textContent = BRAND_NAME; });
+    document.querySelectorAll("[data-brand-mark]").forEach((el) => { el.textContent = BRAND_MARK; });
+    document.title = document.title.replace("BRAND_NAME", BRAND_NAME);
+    const payMailto = document.getElementById("pay-mailto");
+    if (payMailto) payMailto.href = "mailto:" + COACH_EMAIL;
+  </script>
+</body>
+</html>
