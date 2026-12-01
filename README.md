@@ -27,3 +27,17 @@ The intake form auto-POSTs the formatted summary to **FormSubmit.co** (`https://
 Edit the CONFIG block at the bottom of `index.html` and `intake.html` (brand, coach email, bank details). No build step — commit and GitHub Pages redeploys automatically.
 
 Pricing stays A$119 one-off / A$199 per month. Australian English throughout.
+
+## 29 Nov 2026 — UX / SEO / anti-spam improvements (draft PR, not yet merged)
+
+Implemented on branch `improve/site-ux-seo-20261129`, no content or pricing changes:
+
+- **SEO:** canonical URLs, Open Graph + Twitter card meta, `theme-color`, FAQPage JSON-LD (matches the on-page FAQ), `robots.txt`, `sitemap.xml`, `noindex` on the intake form (private client data entry shouldn't rank).
+- **Mobile UX:** tap-friendly full-width CTAs and 44px+ touch targets on small screens.
+- **Intake draft autosave:** answers persist in `localStorage` on this device only (no accounts, no analytics); a refresh no longer wipes the form. Draft shows a "restored" note, is cleared after a successful submit, and "Clear Form" also clears it deliberately.
+- **Anti-spam honeypot:** hidden `_honey` field in the intake form — bots that fill it are silently discarded by FormSubmit; humans never see it.
+- **404 page:** branded fallback with links back to the plan page and intake form.
+- **Intake inputs:** `inputmode` attributes so mobile keyboards show the decimal/numeric pads.
+
+All brand placeholders, Stripe links, bank fallback and the FormSubmit endpoint are unchanged.
+
