@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A Plan You'll Actually Stick To | BRAND_NAME — Online Coaching, Perth, WA</title>
+  <title>A Plan You'll Actually Stick To | Online Coaching</title>
   <meta name="description" content="Evidence-based online training and nutrition coaching built around how you already eat, train, and live. Coached by an ex-pro bodybuilder in Perth, WA." />
   <link rel="canonical" href="https://lilfangsproject-wq.github.io/plan-youll-actually-stick-to/" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23C84B1C'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
@@ -436,7 +436,7 @@
       font-weight: 700;
     }
 
-    /* Pricing pay-note + intake links */
+    /* Pricing note */
     .pay-note {
       max-width: 78ch;
       margin: 1.75rem 0 0;
@@ -446,12 +446,6 @@
       border-radius: var(--radius-md);
       font-size: 0.95rem;
       color: var(--text-secondary);
-    }
-    .price-intake-link {
-      display: block;
-      text-align: center;
-      margin-top: 0.85rem;
-      font-size: 0.9rem;
     }
     /* Pre-launch coach ops checklist note */
     .ops-note {
@@ -581,28 +575,19 @@
   </style>
 </head>
 <body>
-  <!--
-    SETUP NOTE BEFORE PUBLISHING (all edits happen in ONE place — the BRAND & PAYMENT CONFIG <script> near the bottom of this file):
-    1. Brand: set BRAND_NAME and BRAND_MARK. Until then the visible fallback is the literal placeholder text, never a locked brand.
-    2. #STRIPE-ONE-OFF-LINK / #STRIPE-MONTHLY-LINK stay as clearly marked placeholders until Stripe is approved and live.
-       Once live: point the buttons at the real payment links AND set each Stripe link's post-payment redirect to /intake.html
-       so every client still completes the intake.
-    3. Bank transfer fallback: BANK_NAME / BSB / ACCOUNT_NAME / ACCOUNT_NUMBER / PAYMENT_REFERENCE are placeholders only.
-       This page never displays them — it says bank details are emailed privately after booking.
-    4. The intake form is deployed at /intake.html and is already linked from the hero, both pricing cards and the final CTA.
-  -->
+  <!-- Enquiry preview: set PUBLIC_COACH_INBOX below only after the business inbox is approved and delivery is verified. -->
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top"><span data-brand-mark>BRAND_MARK</span> <span data-brand-name>BRAND_NAME</span></a>
+      <a class="brand" href="#top">Online coaching</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#how-it-works">How it works</a>
         <a href="#why-different">Why it's different</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
-        <a href="intake.html">Intake form</a>
+        <a href="#enquire">Enquiries</a>
       </nav>
-      <a class="btn btn-primary btn-sm" href="#pricing">Start your plan</a>
+      <a class="btn btn-primary btn-sm" href="#enquire">Enquire</a>
     </div>
   </header>
 
@@ -615,7 +600,7 @@
           Built around how you already eat, train, and live. Every calorie, protein, and training target is backed by sports-science research — and rewritten after Week 1 to cut the exercises you hate.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="intake.html">Start the 4-minute intake</a>
+          <a class="btn btn-primary" href="#enquire">Enquire about coaching</a>
           <a class="btn btn-secondary" href="#pricing">See coaching options</a>
         </div>
         <div class="hero-proof">
@@ -645,12 +630,12 @@
           <article class="step-card">
             <span class="step-num">STEP 01</span>
             <h3>Tell me how you actually live</h3>
-            <p>Fill out a 4-minute intake form covering your goals, weight, height, gym setup, schedule, and real eating habits — including whether you hate cooking or eat big family dinners.</p>
+            <p>Start with a short enquiry about which option you’re interested in. If it’s a fit, you’ll get the next steps before sharing any personal details.</p>
           </article>
           <article class="step-card">
             <span class="step-num">STEP 02</span>
             <h3>Run your Week 1 ideal baseline</h3>
-            <p>Within 48 hours you get an editable plan with research-backed calorie (kJ/kcal) and protein targets, practical Australian food options, and a tailored training split.</p>
+            <p>Your plan includes calorie (kJ/kcal) and protein targets, practical Australian food options, and a training split tailored to your schedule.</p>
           </article>
           <article class="step-card">
             <span class="step-num">STEP 03</span>
@@ -719,14 +704,13 @@
               <li>Habit-built nutrition structure (no forced meal prep)</li>
               <li>Original training split matched to your gym &amp; schedule</li>
               <li><strong>Includes 1× Week-1 Rebuild:</strong> tell me which exercises you hate and I'll optimise and compress the plan</li>
-              <li>Delivered as an editable Google Doc + PDF within 48 hours</li>
+              <li>Editable Google Doc and PDF</li>
             </ul>
-            <a class="btn btn-outline-dark btn-block" href="#STRIPE-ONE-OFF-LINK">Get your custom plan — A$119</a>
-            <a class="price-intake-link" href="intake.html">Card checkout coming — start with the intake form</a>
+            <a class="btn btn-outline-dark btn-block" href="#enquire">Enquire about the one-off plan</a>
           </article>
 
           <article class="price-card featured">
-            <span class="badge">Most Popular</span>
+            <span class="badge">Ongoing support</span>
             <h3>Monthly Adaptive Coaching</h3>
             <p class="price-desc">Best if you want your plan evolving with you every week until results become automatic.</p>
             <div class="price-amount">A$199 <span>/ month · cancel anytime</span></div>
@@ -737,16 +721,10 @@
               <li>Direct messaging support for form questions &amp; meal swaps</li>
               <li>Flexible adjustments for travel, FIFO swings, or busy weeks</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="#STRIPE-MONTHLY-LINK">Start monthly coaching — A$199/mo</a>
-            <a class="price-intake-link" href="intake.html">Card checkout coming — start with the intake form</a>
+            <a class="btn btn-primary btn-block" href="#enquire">Enquire about monthly coaching</a>
           </article>
         </div>
-        <p class="pay-note">
-          <strong>Bank transfer available while card payments are being set up:</strong> complete the
-          <a href="intake.html">intake form</a> and the payment details — BSB, account name, account number and your
-          personal payment reference — are emailed to you privately after booking. Bank details are never published on
-          this page. Questions first? <a id="pay-mailto" href="mailto:newmy@mail.grokbot.com">Email the coach</a>.
-        </p>
+        <p class="pay-note">Enquiring does not book coaching or take a payment.</p>
       </div>
     </section>
 
@@ -769,8 +747,8 @@
             <p>Every plan includes both calories and Australian kilojoules, plus the simple rule of thumb: divide kJ on any Aussie nutrition label by 4 to get approximate calories (exact conversion is 4.184 kJ per calorie per the <a href="https://www.betterhealth.vic.gov.au/health/healthyliving/kilojoules-and-calories" target="_blank" rel="noopener">Better Health Channel</a>).</p>
           </details>
           <details>
-            <summary>What happens right after I pay?</summary>
-            <p>Card checkout will run securely via <a href="https://stripe.com/au/checkout/payment-links" target="_blank" rel="noopener">Stripe</a> (cards, Apple Pay, Google Pay), and you'll be redirected straight to the 4-minute intake form. While card payments are being set up, bank transfer is available: complete the intake form and the bank details plus your payment reference are emailed to you privately. Either way, once your intake is in, your custom plan link lands in your inbox within 48 hours.</p>
+            <summary>Does an enquiry commit me to paying?</summary>
+            <p>An enquiry does not commit you to coaching or collect payment. If coaching is a fit, you can confirm the next steps before paying. Do not send health information in your first enquiry.</p>
           </details>
           <details>
             <summary>Is there a lock-in contract on monthly coaching?</summary>
@@ -780,14 +758,15 @@
       </div>
     </section>
 
-    <section class="cta-band">
+    <section id="enquire" class="cta-band" aria-labelledby="enquiry-title">
       <div class="container">
-        <h2>Ready for a plan built around your actual life?</h2>
-        <p>Pick your option, spend 4 minutes on the intake form, and get your Week 1 plan in your inbox within 48 hours.</p>
-        <div class="hero-actions" style="margin-bottom: 0;">
-          <a class="btn btn-primary" href="intake.html">Start the intake now — pay after</a>
-          <a class="btn btn-secondary" href="#STRIPE-MONTHLY-LINK">Monthly Coaching (A$199/mo)</a>
-          <a class="btn btn-secondary" href="#STRIPE-ONE-OFF-LINK">One-Off Plan (A$119)</a>
+        <h2 id="enquiry-title">Enquire about online coaching</h2>
+        <p id="enquiry-status">Preview only. Enquiries aren’t open here yet. Nothing can be submitted or paid on this page.</p>
+        <div id="enquiry-links" style="display: none;">
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a id="enquire-one-off" class="btn btn-primary">Email about the one-off plan (A$119)</a>
+            <a id="enquire-monthly" class="btn btn-secondary">Email about monthly coaching (A$199/mo)</a>
+          </div>
         </div>
       </div>
     </section>
@@ -830,8 +809,8 @@
       },
       {
         "@type": "Question",
-        "name": "What happens right after I pay?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Card checkout will run securely via Stripe (cards, Apple Pay, Google Pay), and you'll be redirected straight to the 4-minute intake form. While card payments are being set up, bank transfer is available: complete the intake form and the bank details plus your payment reference are emailed to you privately. Either way, once your intake is in, your custom plan link lands in your inbox within 48 hours." }
+        "name": "Does an enquiry commit me to paying?",
+        "acceptedAnswer": { "@type": "Answer", "text": "An enquiry does not commit you to coaching or collect payment. If coaching is a fit, you can confirm the next steps before paying. Do not send health information in your first enquiry." }
       },
       {
         "@type": "Question",
@@ -842,32 +821,20 @@
   }
   </script>
   <script>
-    // ============================================================
-    // BRAND & PAYMENT CONFIG — the single place to edit.
-    // BRAND_NAME / BRAND_MARK: replace once the final brand is chosen.
-    // Everything below stays a clearly marked placeholder until it is
-    // explicitly approved. There are NO live payment links in this file.
-    // ============================================================
-    const BRAND_NAME = "BRAND_NAME";
-    const BRAND_MARK = "BRAND_MARK";
-
-    // Bank-transfer fallback (placeholders ONLY — never publish real
-    // account numbers publicly; details are emailed privately after booking).
-    const BANK_DETAILS = {
-      bankName: "BANK_NAME",
-      bsb: "BSB",
-      accountName: "ACCOUNT_NAME",
-      accountNumber: "ACCOUNT_NUMBER",
-      paymentReference: "PAYMENT_REFERENCE"
-    };
-
-    // Coach inbox used on the public "Email the coach" link.
-    const COACH_EMAIL = "newmy@mail.grokbot.com";
-    document.querySelectorAll("[data-brand-name]").forEach((el) => { el.textContent = BRAND_NAME; });
-    document.querySelectorAll("[data-brand-mark]").forEach((el) => { el.textContent = BRAND_MARK; });
-    document.title = document.title.replace("BRAND_NAME", BRAND_NAME);
-    const payMailto = document.getElementById("pay-mailto");
-    if (payMailto) payMailto.href = "mailto:" + COACH_EMAIL;
+    // Activation: insert a verified business enquiry email approved for public display.
+    // Leave blank until then. No site form, checkout or automatic send is enabled.
+    const PUBLIC_COACH_INBOX = "planstickcoaching@proton.me";
+    if (/^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(PUBLIC_COACH_INBOX)) {
+      const subjects = [
+        ["enquire-one-off", "Online coaching enquiry: one-off plan"],
+        ["enquire-monthly", "Online coaching enquiry: monthly coaching"]
+      ];
+      for (const [id, subject] of subjects) {
+        document.getElementById(id).href = "mailto:" + PUBLIC_COACH_INBOX + "?subject=" + encodeURIComponent(subject);
+      }
+      document.getElementById("enquiry-status").textContent = "Choose an option to open a draft in your email app. Please don't include medical, injury or other health details.";
+      document.getElementById("enquiry-links").style.removeProperty("display");
+    }
   </script>
 </body>
 </html>
