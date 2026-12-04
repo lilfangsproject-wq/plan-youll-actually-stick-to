@@ -575,7 +575,6 @@
   </style>
 </head>
 <body>
-  <!-- Enquiry preview: set PUBLIC_COACH_INBOX below only after the business inbox is approved and delivery is verified. -->
 
   <header class="site-header">
     <div class="container header-inner">
@@ -587,7 +586,7 @@
         <a href="#faq">FAQ</a>
         <a href="#enquire">Enquiries</a>
       </nav>
-      <a class="btn btn-primary btn-sm" href="#enquire">Enquire</a>
+      <a class="btn btn-primary btn-sm" href="#pricing">Choose a plan</a>
     </div>
   </header>
 
@@ -600,8 +599,8 @@
           Built around how you already eat, train, and live. Every calorie, protein, and training target is backed by sports-science research — and rewritten after Week 1 to cut the exercises you hate.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#enquire">Enquire about coaching</a>
-          <a class="btn btn-secondary" href="#pricing">See coaching options</a>
+          <a class="btn btn-primary" href="#pricing">See coaching options</a>
+          <a class="btn btn-secondary" href="#how-it-works">How it works</a>
         </div>
         <div class="hero-proof">
           <div class="proof-item">
@@ -630,7 +629,7 @@
           <article class="step-card">
             <span class="step-num">STEP 01</span>
             <h3>Tell me how you actually live</h3>
-            <p>Start with a short enquiry about which option you’re interested in. If it’s a fit, you’ll get the next steps before sharing any personal details.</p>
+            <p>Choose your plan below and pay through Stripe. After payment, you’ll go to the intake form to tell me about your goals, schedule and gym access.</p>
           </article>
           <article class="step-card">
             <span class="step-num">STEP 02</span>
@@ -706,7 +705,7 @@
               <li><strong>Includes 1× Week-1 Rebuild:</strong> tell me which exercises you hate and I'll optimise and compress the plan</li>
               <li>Editable Google Doc and PDF</li>
             </ul>
-            <a class="btn btn-outline-dark btn-block" href="#enquire">Enquire about the one-off plan</a>
+            <a class="btn btn-outline-dark btn-block" href="https://buy.stripe.com/fZu6oI3N32zCaKu7j45J600">Buy the one-off plan</a>
           </article>
 
           <article class="price-card featured">
@@ -721,10 +720,10 @@
               <li>Direct messaging support for form questions &amp; meal swaps</li>
               <li>Flexible adjustments for travel, FIFO swings, or busy weeks</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="#enquire">Enquire about monthly coaching</a>
+            <a class="btn btn-primary btn-block" href="https://buy.stripe.com/7sYeVe97n1vy3i2avg5J601">Subscribe to monthly coaching</a>
           </article>
         </div>
-        <p class="pay-note">Enquiring does not book coaching or take a payment.</p>
+        <p class="pay-note">Stripe handles payments in AUD. After payment, you’ll be directed to the coaching intake form.</p>
       </div>
     </section>
 
@@ -761,7 +760,7 @@
     <section id="enquire" class="cta-band" aria-labelledby="enquiry-title">
       <div class="container">
         <h2 id="enquiry-title">Enquire about online coaching</h2>
-        <p id="enquiry-status">Preview only. Enquiries aren’t open here yet. Nothing can be submitted or paid on this page.</p>
+        <p id="enquiry-status">Have a question before choosing a plan?</p>
         <div id="enquiry-links" style="display: none;">
           <div class="hero-actions" style="margin-bottom: 0;">
             <a id="enquire-one-off" class="btn btn-primary">Email about the one-off plan (A$119)</a>
@@ -821,8 +820,6 @@
   }
   </script>
   <script>
-    // Activation: insert a verified business enquiry email approved for public display.
-    // Leave blank until then. No site form, checkout or automatic send is enabled.
     const PUBLIC_COACH_INBOX = "planstickcoaching@proton.me";
     if (/^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(PUBLIC_COACH_INBOX)) {
       const subjects = [
