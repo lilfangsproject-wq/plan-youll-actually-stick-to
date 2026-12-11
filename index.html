@@ -18,7 +18,7 @@
   <meta name="twitter:description" content="Evidence-based online training and nutrition coaching built around how you already eat, train, and live. Coached by an ex-pro bodybuilder in Perth, WA." />
   <style>
     :root {
-      --bg-page: #F6F5F0;
+      --bg-page: #FFFFFF;
       --bg-surface: #FFFFFF;
       --bg-dark: #121417;
       --bg-dark-elevated: #1B1F24;
@@ -28,6 +28,7 @@
       --text-muted-on-dark: #A6B0BA;
       --accent: #C84B1C;
       --accent-hover: #A93D15;
+      --accent-text: #9B3815;
       --accent-soft: #FDF0EB;
       --border-subtle: #E2E0D8;
       --border-dark: #2A3038;
@@ -55,7 +56,7 @@
     }
 
     a {
-      color: var(--accent);
+      color: var(--accent-text);
       text-underline-offset: 3px;
     }
 
@@ -182,13 +183,10 @@
     }
 
     .eyebrow {
-      display: inline-block;
-      font-size: 0.8125rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #F08A63;
-      margin-bottom: 1rem;
+      display: block;
+      font-size: 0.9375rem;
+      color: var(--text-muted-on-dark);
+      margin: 0 0 1rem;
     }
 
     .hero h1 {
@@ -197,6 +195,7 @@
       line-height: 1.1;
       letter-spacing: -0.025em;
       max-width: 18ch;
+      text-wrap: balance;
     }
 
     .hero-sub {
@@ -281,7 +280,7 @@
       font-size: 0.8125rem;
       font-weight: 700;
       letter-spacing: 0.06em;
-      color: var(--accent);
+      color: var(--accent-text);
       background: var(--accent-soft);
       padding: 0.25rem 0.6rem;
       border-radius: var(--radius-sm);
@@ -292,12 +291,14 @@
       margin: 0 0 0.5rem;
       font-size: 1.15rem;
       letter-spacing: -0.01em;
+      text-wrap: balance;
     }
 
     .step-card p {
       margin: 0;
       color: var(--text-secondary);
       font-size: 0.95rem;
+      text-wrap: pretty;
     }
 
     /* Comparison Table */
@@ -327,7 +328,7 @@
     }
 
     thead th {
-      background: var(--bg-page);
+      background: #F5F6F7;
       font-size: 0.85rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -335,7 +336,7 @@
     }
 
     thead th.col-ours {
-      color: var(--accent);
+      color: var(--accent-text);
     }
 
     td:first-child {
@@ -426,6 +427,7 @@
       position: relative;
       padding-left: 1.4rem;
       font-size: 0.95rem;
+      text-wrap: pretty;
     }
 
     .feature-list li::before {
@@ -449,7 +451,8 @@
     }
     /* Pre-launch coach ops checklist note */
     .ops-note {
-      max-width: 78ch;
+      max-width: 60ch;
+      overflow-wrap: break-word;
       margin: 1.25rem 0 1rem;
       padding: 0.85rem 1rem;
       background: var(--bg-surface);
@@ -593,7 +596,7 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Online Coaching · Perth, Western Australia</span>
+        <p class="eyebrow">Online coaching in Perth, WA</p>
         <h1>A plan you'll actually stick to.</h1>
         <p class="hero-sub">
           Built around how you already eat, train, and live. Every calorie, protein, and training target is backed by sports-science research — and rewritten after Week 1 to cut the exercises you hate.
